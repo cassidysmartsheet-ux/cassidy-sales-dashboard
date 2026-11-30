@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:02:00+00:00",
+  "generatedAt": "2026-11-30T15:23:26+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
     "today": "2026-11-30",
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 4397491,
-      "count": 44,
+      "amount": 4527705,
+      "count": 45,
       "priorMonth": 10211327
     },
     "laborMonthBacklog": {
@@ -66,8 +66,8 @@
   "estimators": [
     {
       "name": "D Vaillancourt",
-      "bidsCount": 19,
-      "bidsAmount": 1482392,
+      "bidsCount": 20,
+      "bidsAmount": 1612606,
       "wonCount": 0,
       "wonAmount": 0,
       "lostCount": 0,
@@ -176,7 +176,7 @@
     },
     {
       "weekStart": "2026-11-30",
-      "bid": 0,
+      "bid": 130214,
       "won": 0,
       "wonLY": 0
     }
