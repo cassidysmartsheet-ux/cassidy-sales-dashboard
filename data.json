@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T15:23:26+00:00",
+  "generatedAt": "2026-12-01T05:58:46+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
-    "today": "2026-11-30",
-    "mtdStart": "2026-11-01",
-    "priorMtdStart": "2026-10-01",
-    "priorMtdEnd": "2026-10-31"
+    "today": "2026-12-01",
+    "mtdStart": "2026-12-01",
+    "priorMtdStart": "2026-11-01",
+    "priorMtdEnd": "2026-11-30"
   },
   "kpis": {
     "hitRate90d": {
@@ -16,15 +16,15 @@
     "soldMTD": {
       "amount": 0,
       "count": 0,
-      "priorMonth": 919281,
+      "priorMonth": 0,
       "yoySameMonth": 0,
       "dateSignedPopulated": false,
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 4527705,
-      "count": 45,
-      "priorMonth": 10211327
+      "amount": 0,
+      "count": 0,
+      "priorMonth": 4699028
     },
     "laborMonthBacklog": {
       "months": 0.84,
@@ -63,44 +63,7 @@
       }
     ]
   },
-  "estimators": [
-    {
-      "name": "D Vaillancourt",
-      "bidsCount": 20,
-      "bidsAmount": 1612606,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "B Dunn",
-      "bidsCount": 8,
-      "bidsAmount": 138634,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "S Milbury",
-      "bidsCount": 14,
-      "bidsAmount": 2771250,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "K Sprague",
-      "bidsCount": 3,
-      "bidsAmount": 5215,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    }
-  ],
+  "estimators": [],
   "weeklySeries": [
     {
       "weekStart": "2026-09-07",
@@ -176,7 +139,7 @@
     },
     {
       "weekStart": "2026-11-30",
-      "bid": 130214,
+      "bid": 301538,
       "won": 0,
       "wonLY": 0
     }
@@ -188,7 +151,7 @@
       "jobNum": "3587-26",
       "company": "Salem Covenant Church",
       "amount": 487464,
-      "ageDays": 276
+      "ageDays": 277
     }
   ],
   "leadPipeline": {
