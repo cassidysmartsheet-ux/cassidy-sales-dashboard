@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T05:58:46+00:00",
+  "generatedAt": "2026-12-02T01:50:29+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
-    "today": "2026-12-01",
+    "today": "2026-12-02",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30"
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 0,
-      "count": 0,
+      "amount": 91563,
+      "count": 4,
       "priorMonth": 4699028
     },
     "laborMonthBacklog": {
@@ -63,7 +63,35 @@
       }
     ]
   },
-  "estimators": [],
+  "estimators": [
+    {
+      "name": "B Dunn",
+      "bidsCount": 1,
+      "bidsAmount": 4992,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
+      "name": "S Milbury",
+      "bidsCount": 1,
+      "bidsAmount": 5483,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
+      "name": "D Vaillancourt",
+      "bidsCount": 2,
+      "bidsAmount": 81088,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    }
+  ],
   "weeklySeries": [
     {
       "weekStart": "2026-09-07",
@@ -139,7 +167,7 @@
     },
     {
       "weekStart": "2026-11-30",
-      "bid": 301538,
+      "bid": 393101,
       "won": 0,
       "wonLY": 0
     }
@@ -151,7 +179,7 @@
       "jobNum": "3587-26",
       "company": "Salem Covenant Church",
       "amount": 487464,
-      "ageDays": 277
+      "ageDays": 278
     }
   ],
   "leadPipeline": {
