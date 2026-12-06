@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T19:01:49+00:00",
+  "generatedAt": "2026-12-06T00:57:11+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
-    "today": "2026-12-05",
+    "today": "2026-12-06",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30"
@@ -188,7 +188,7 @@
       "jobNum": "3587-26",
       "company": "Salem Covenant Church",
       "amount": 487464,
-      "ageDays": 281
+      "ageDays": 282
     }
   ],
   "leadPipeline": {
