@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:37:48+00:00",
+  "generatedAt": "2026-12-07T16:18:51+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
     "today": "2026-12-07",
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 1018547,
-      "count": 23,
+      "amount": 1123200,
+      "count": 26,
       "priorMonth": 4699028
     },
     "laborMonthBacklog": {
@@ -65,18 +65,18 @@
   },
   "estimators": [
     {
-      "name": "K Sprague",
-      "bidsCount": 14,
-      "bidsAmount": 0,
+      "name": "D Vaillancourt",
+      "bidsCount": 9,
+      "bidsAmount": 1107132,
       "wonCount": 0,
       "wonAmount": 0,
       "lostCount": 0,
       "hitRatePct": null
     },
     {
-      "name": "D Vaillancourt",
-      "bidsCount": 6,
-      "bidsAmount": 1002480,
+      "name": "K Sprague",
+      "bidsCount": 14,
+      "bidsAmount": 0,
       "wonCount": 0,
       "wonAmount": 0,
       "lostCount": 0,
@@ -176,7 +176,7 @@
     },
     {
       "weekStart": "2026-12-07",
-      "bid": 0,
+      "bid": 104653,
       "won": 0,
       "wonLY": 0
     }
