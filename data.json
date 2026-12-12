@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:00:27+00:00",
+  "generatedAt": "2026-12-12T04:10:14+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
-    "today": "2026-12-11",
+    "today": "2026-12-12",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30"
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 1193098,
-      "count": 31,
+      "amount": 1228512,
+      "count": 33,
       "priorMonth": 4699028
     },
     "laborMonthBacklog": {
@@ -65,6 +65,24 @@
   },
   "estimators": [
     {
+      "name": "B Dunn",
+      "bidsCount": 4,
+      "bidsAmount": 23044,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
+      "name": "K Sprague",
+      "bidsCount": 15,
+      "bidsAmount": 31474,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
       "name": "S Milbury",
       "bidsCount": 2,
       "bidsAmount": 8698,
@@ -77,24 +95,6 @@
       "name": "D Vaillancourt",
       "bidsCount": 12,
       "bidsAmount": 1165296,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "B Dunn",
-      "bidsCount": 3,
-      "bidsAmount": 19104,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "K Sprague",
-      "bidsCount": 14,
-      "bidsAmount": 0,
       "wonCount": 0,
       "wonAmount": 0,
       "lostCount": 0,
@@ -176,7 +176,7 @@
     },
     {
       "weekStart": "2026-12-07",
-      "bid": 174551,
+      "bid": 209966,
       "won": 0,
       "wonLY": 0
     }
@@ -188,7 +188,7 @@
       "jobNum": "3587-26",
       "company": "Salem Covenant Church",
       "amount": 487464,
-      "ageDays": 287
+      "ageDays": 288
     }
   ],
   "leadPipeline": {
