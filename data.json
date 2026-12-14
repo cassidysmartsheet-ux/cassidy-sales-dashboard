@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T23:46:06+00:00",
+  "generatedAt": "2026-12-14T12:14:07+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
-    "today": "2026-12-13",
+    "today": "2026-12-14",
     "mtdStart": "2026-12-01",
     "priorMtdStart": "2026-11-01",
     "priorMtdEnd": "2026-11-30"
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 2703682,
-      "count": 35,
+      "amount": 3388219,
+      "count": 38,
       "priorMonth": 4699028
     },
     "laborMonthBacklog": {
@@ -33,10 +33,10 @@
     },
     "avgPerSY": {
       "last30": null,
-      "prior30": 41.27,
+      "prior30": 41.73,
       "deltaPct": null,
       "sampleSizeRecent": 0,
-      "sampleSizePrior": 3
+      "sampleSizePrior": 2
     }
   },
   "pipeline": {
@@ -65,6 +65,15 @@
   },
   "estimators": [
     {
+      "name": "D Vaillancourt",
+      "bidsCount": 15,
+      "bidsAmount": 1849833,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
       "name": "B Dunn",
       "bidsCount": 6,
       "bidsAmount": 1498213,
@@ -90,24 +99,9 @@
       "wonAmount": 0,
       "lostCount": 0,
       "hitRatePct": null
-    },
-    {
-      "name": "D Vaillancourt",
-      "bidsCount": 12,
-      "bidsAmount": 1165296,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
     }
   ],
   "weeklySeries": [
-    {
-      "weekStart": "2026-09-14",
-      "bid": 1908777,
-      "won": 0,
-      "wonLY": 0
-    },
     {
       "weekStart": "2026-09-21",
       "bid": 3284898,
@@ -176,7 +170,13 @@
     },
     {
       "weekStart": "2026-12-07",
-      "bid": 1685135,
+      "bid": 2369672,
+      "won": 0,
+      "wonLY": 0
+    },
+    {
+      "weekStart": "2026-12-14",
+      "bid": 0,
       "won": 0,
       "wonLY": 0
     }
@@ -188,7 +188,7 @@
       "jobNum": "3587-26",
       "company": "Salem Covenant Church",
       "amount": 487464,
-      "ageDays": 289
+      "ageDays": 290
     }
   ],
   "leadPipeline": {
