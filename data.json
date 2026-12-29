@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:04:06+00:00",
+  "generatedAt": "2026-12-29T18:49:03+00:00",
   "source": "Cassidy Smartsheet — Completed_JobCostingSheets + Operations Schedule + Sales Leads Pipeline",
   "asOf": {
     "today": "2026-12-29",
@@ -22,8 +22,8 @@
       "note": "by Date of Estimate — Date Signed not populated"
     },
     "bidMTD": {
-      "amount": 4789895,
-      "count": 46,
+      "amount": 4920945,
+      "count": 47,
       "priorMonth": 4698278
     },
     "laborMonthBacklog": {
@@ -65,6 +65,15 @@
   },
   "estimators": [
     {
+      "name": "S Milbury",
+      "bidsCount": 4,
+      "bidsAmount": 142772,
+      "wonCount": 0,
+      "wonAmount": 0,
+      "lostCount": 0,
+      "hitRatePct": null
+    },
+    {
       "name": "D Vaillancourt",
       "bidsCount": 20,
       "bidsAmount": 2814797,
@@ -77,15 +86,6 @@
       "name": "B Dunn",
       "bidsCount": 8,
       "bidsAmount": 1931902,
-      "wonCount": 0,
-      "wonAmount": 0,
-      "lostCount": 0,
-      "hitRatePct": null
-    },
-    {
-      "name": "S Milbury",
-      "bidsCount": 3,
-      "bidsAmount": 11722,
       "wonCount": 0,
       "wonAmount": 0,
       "lostCount": 0,
@@ -176,7 +176,7 @@
     },
     {
       "weekStart": "2026-12-28",
-      "bid": 224571,
+      "bid": 355621,
       "won": 0,
       "wonLY": 0
     }
